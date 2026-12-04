@@ -1,4 +1,4 @@
-# 📫 FewChat
+# 📫 ipsChat
 
 **Instagram DM automation you own.** Someone comments a keyword on your reel, and they get your DM with the link, in about a second. Story replies, DM keywords, a visual flow builder, a live inbox and your numbers are all included.
 
